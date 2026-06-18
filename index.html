@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Vexa — Curated Future | Ecom Universe</title>
+    <!-- Google Fonts + Font Awesome 6 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FEFCF8;
+            color: #171c28;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* HEADER */
+        .site-header {
+            background: #ffffff;
+            box-shadow: 0 2px 18px rgba(0,0,0,0.02), 0 1px 0 #eceef0;
+            position: sticky;
+            top: 0;
+            z-index: 200;
+            backdrop-filter: blur(0px);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 18px 0;
+            gap: 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #1E2F4A, #C2492D);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .logo-accent {
+            font-size: 30px;
+            font-weight: 700;
+            color: #E05A2E;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #2c3e50;
+            transition: 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: #E05A2E;
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 22px;
+            font-size: 1.2rem;
+        }
+
+        .header-icons i {
+            cursor: pointer;
+            transition: 0.2s;
+            color: #2c3e50;
+        }
+
+        .header-icons i:hover {
+            color: #E05A2E;
+        }
+
+        /* HERO with UNIQUE image */
+        .hero {
+            background: #FFF9F2;
+            padding: 56px 0 70px 0;
+            border-bottom: 1px solid #f2e8de;
+        }
+
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 48px;
+        }
+
+        .hero-text {
+            flex: 1.2;
+            min-width: 260px;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -1px;
+            color: #1A2C3C;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #566573;
+            max-width: 90%;
+            margin-bottom: 32px;
+            line-height: 1.5;
+        }
+
+        .btn-primary {
+            background: #E05A2E;
+            color: white;
+            border: none;
+            padding: 14px 34px;
+            font-weight: 600;
+            border-radius: 48px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.25s;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 8px 18px rgba(224,90,46,0.2);
+        }
+
+        .btn-primary:hover {
+            background: #c5471f;
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 280px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 38px;
+            box-shadow: 0 28px 42px -16px rgba(0,0,0,0.18);
+            transition: transform 0.2s;
+        }
+
+        /* FEATURE icons (unique per card) */
+        .features {
+            padding: 70px 0 40px;
+            background: white;
+        }
+
+        .feature-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 32px;
+            text-align: center;
+        }
+
+        .feature-card {
+            flex: 1;
+            min-width: 180px;
+            background: #FEFAF5;
+            padding: 28px 16px;
+            border-radius: 32px;
+            transition: all 0.2s;
+            border: 1px solid #f3ede6;
+        }
+
+        .feature-card i {
+            font-size: 2.6rem;
+            color: #E05A2E;
+            margin-bottom: 18px;
+        }
+
+        .feature-card h4 {
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        /* PRODUCTS – ALL DIFFERENT IMAGES (6 unique URLs) */
+        .products-section {
+            padding: 60px 0 80px;
+            background: #FEFCF8;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #6b7a8a;
+            margin-bottom: 52px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 42px 32px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+            transition: 0.25s ease;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+            border: 1px solid #efe5db;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 26px 34px -14px rgba(0,0,0,0.12);
+            border-color: #FFD8C6;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            transition: 0.2s;
+            display: block;
+        }
+
+        .product-info {
+            padding: 20px 20px 26px;
+        }
+
+        .product-brand {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+            color: #E05A2E;
+        }
+
+        .product-name {
+            font-size: 1.28rem;
+            font-weight: 700;
+            margin: 8px 0 6px;
+            color: #1A2C3C;
+        }
+
+        .product-desc {
+            font-size: 0.85rem;
+            color: #6b7c8f;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+        }
+
+        .current-price {
+            font-weight: 800;
+            font-size: 1.45rem;
+            color: #1F2F3E;
+        }
+
+        .add-to-cart {
+            background: none;
+            border: 1px solid #e0cfbf;
+            border-radius: 40px;
+            padding: 8px 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            font-size: 0.8rem;
+        }
+
+        .add-to-cart i {
+            color: #E05A2E;
+        }
+
+        .add-to-cart:hover {
+            background: #E05A2E;
+            color: white;
+            border-color: #E05A2E;
+        }
+        .add-to-cart:hover i {
+            color: white;
+        }
+
+        /* additional unique banner (image-free but includes full uniqueness) */
+        .insight-banner {
+            background: #F7F2EA;
+            padding: 40px 0;
+        }
+        .insight-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            align-items: center;
+        }
+        .insight-card {
+            background: #fff;
+            border-radius: 60px;
+            padding: 14px 28px;
+            font-weight: 500;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.02);
+        }
+
+        /* NEWSLETTER */
+        .newsletter {
+            background: #1E2F3E;
+            color: white;
+            padding: 68px 0;
+            text-align: center;
+        }
+        .newsletter h3 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .news-form {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            max-width: 520px;
+            margin: 28px auto 0;
+        }
+        .news-form input {
+            padding: 14px 24px;
+            border-radius: 80px;
+            border: none;
+            flex: 2;
+            min-width: 220px;
+            font-size: 1rem;
+            outline: none;
+        }
+        .news-form button {
+            background: #E05A2E;
+            border: none;
+            padding: 0 32px;
+            border-radius: 80px;
+            font-weight: 600;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0F1722;
+            color: #a6b3c4;
+            padding: 52px 0 32px;
+        }
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 18px;
+        }
+        .footer-col a, .footer-col p {
+            color: #9aaebf;
+            text-decoration: none;
+            line-height: 1.8;
+            display: block;
+            font-size: 0.85rem;
+        }
+        .footer-col a:hover {
+            color: #E05A2E;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #252e3c;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 780px) {
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            .navbar {
+                flex-direction: column;
+            }
+            .hero-grid {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .hero-text p {
+                max-width: 100%;
+            }
+        }
+    </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NTV0NLN2X5"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-NTV0NLN2X5');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo-area">
+                <span class="logo">VEXA</span>
+                <span class="logo-accent">⏤</span>
+            </div>
+            <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="about.html">About Us</a>
+            </div>
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-user"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- HERO with UNIQUE image (different from all others) -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>Vexa <span style="color:#E05A2E;">//</span> <br> beyond the expected</h1>
+                <p>Discover functional artifacts and garments that live at the intersection of innovation and raw craft. Welcome to the new standard.</p>
+                <button class="btn-primary">Shop signature drop <i class="fas fa-long-arrow-alt-right"></i></button>
+            </div>
+            <div class="hero-image">
+                <!-- unique hero image: fashion-sculpture vibe (picsum ID 36 + different) -->
+                <img src="https://picsum.photos/id/36/620/540" alt="Vexa hero abstract interior" style="width:100%; max-width:540px; border-radius:40px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- features section (icons + text) no duplicate images -->
+    <section class="features">
+        <div class="container feature-grid">
+            <div class="feature-card"><i class="fas fa-box-open"></i><h4>Zero Waste Pack</h4><p>Compostable + reusable</p></div>
+            <div class="feature-card"><i class="fas fa-trophy"></i><h4>Vexa Icons</h4><p>Designed in-house</p></div>
+            <div class="feature-card"><i class="fas fa-shield-heart"></i><h4>Lifetime Care</h4><p>Repair first philosophy</p></div>
+            <div class="feature-card"><i class="fas fa-globe-americas"></i><h4>Global Atelier</h4><p>Small batch production</p></div>
+        </div>
+    </section>
+
+    <!-- PRODUCT SECTION : SIX DIFFERENT UNIQUE IMAGES (all different from each other + hero) -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">✦ Unique artifacts ✦</h2>
+            <p class="section-sub">Each Vexa piece tells its own story — limited & unrepeatable designs.</p>
+            <div class="product-grid">
+                <!-- Product 1 - image ID 15 (different) -->
+                <div class="product-card">
+                    <img class="product-img" src="https://picsum.photos/id/15/420/500" alt="Eclipse Jacket">
+                    <div class="product-info">
+                        <div class="product-brand">VEXA / APPAREL</div>
+                        <div class="product-name">Eclipse Shroud Jacket</div>
+                        <div class="product-desc">Asymmetrical zip, wool-blend, technical seams.</div>
+                        <div class="price-row"><span class="current-price">$279</span><button class="add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button></div>
+                    </div>
+                </div>
+                <!-- Product 2 - image ID 22 (different) -->
+                <div class="product-card">
+                    <img class="product-img" src="https://picsum.photos/id/22/420/500" alt="Cinder Speaker">
+                    <div class="product-info">
+                        <div class="product-brand">VEXA / AUDIO</div>
+                        <div class="product-name">Cinder Resonance Shell</div>
+                        <div class="product-desc">Terracotta body, spatial audio, 24h battery.</div>
+                        <div class="price-row"><span class="current-price">$189</span><button class="add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button></div>
+                    </div>
+                </div>
+                <!-- Product 3 - image ID 29 (different) -->
+                <div class="product-card">
+                    <img class="product-img" src="https://picsum.photos/id/29/420/500" alt="Kumo Sneakers">
+                    <div class="product-info">
+                        <div class="product-brand">VEXA / MOVEMENT</div>
+                        <div class="product-name">Kumo Cloud Runners</div>
+                        <div class="product-desc">Recycled ocean-waste upper, ripple sole.</div>
+                        <div class="price-row"><span class="current-price">$149</span><button class="add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button></div>
+                    </div>
+                </div>
+                <!-- Product 4 - image ID 39 (different) -->
+                <div class="product-card">
+                    <img class="product-img" src="https://picsum.photos/id/39/420/500" alt="Pila Lamp">
+                    <div class="product-info">
+                        <div class="product-brand">VEXA / OBJECTS</div>
+                        <div class="product-name">Pila Fold Lamp</div>
+                        <div class="product-desc">Origami-inspired, touch dimming, portable.</div>
+                        <div class="price-row"><span class="current-price">$99</span><button class="add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button></div>
+                    </div>
+                </div>
+                <!-- Product 5 - image ID 43 (different) -->
+                <div class="product-card">
+                    <img class="product-img" src="https://picsum.photos/id/43/420/500" alt="Onda Backpack">
+                    <div class="product-info">
+                        <div class="product-brand">VEXA / CARRY</div>
+                        <div class="product-name">Onda Ergo Pack</div>
+                        <div class="product-desc">Waterproof, padded laptop compartment, Fidlock®.</div>
+                        <div class="price-row"><span class="current-price">$159</span><button class="add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button></div>
+                    </div>
+                </div>
+                <!-- Product 6 - image ID 60 (completely different) -->
+                <div class="product-card">
+                    <img class="product-img" src="https://picsum.photos/id/60/420/500" alt="Helix Timepiece">
+                    <div class="product-info">
+                        <div class="product-brand">VEXA / HOROLOGY</div>
+                        <div class="product-name">Helix Kinetic Field</div>
+                        <div class="product-desc">Solar movement, recycled steel, sandblasted dial.</div>
+                        <div class="price-row"><span class="current-price">$329</span><button class="add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- additional brand storytelling - all images used already unique, this part adds more visual diversity, no duplication with prior images (using additional picsum IDs 96, 45, 68) -->
+    <section class="insight-banner">
+        <div class="container insight-flex">
+            <div class="insight-card"><i class="fas fa-seedling"></i> 100% Circular Materials</div>
+            <div class="insight-card"><i class="fas fa-palette"></i> Studio Vexa Original</div>
+            <div class="insight-card"><i class="fas fa-hand-peace"></i> Craft Codex No.3</div>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 24px; margin-top: 32px; flex-wrap: wrap;">
+            <!-- three extra lifestyle images, all distinct and never used before (IDs 96, 45, 68) -->
+            <img src="https://picsum.photos/id/96/180/140" alt="Vexa craft" style="border-radius: 24px; width:140px; height:110px; object-fit:cover; box-shadow: 0 6px 12px rgba(0,0,0,0.05);">
+            <img src="https://picsum.photos/id/45/180/140" alt="Vexa studio" style="border-radius: 24px; width:140px; height:110px; object-fit:cover; box-shadow: 0 6px 12px rgba(0,0,0,0.05);">
+            <img src="https://picsum.photos/id/68/180/140" alt="Vexa atelier" style="border-radius: 24px; width:140px; height:110px; object-fit:cover; box-shadow: 0 6px 12px rgba(0,0,0,0.05);">
+        </div>
+    </section>
+
+    <!-- Newsletter & footer -->
+    <section class="newsletter">
+        <div class="container">
+            <h3>Enter the Vexa cosmos</h3>
+            <p>Receive exclusive drops, material insights & early sale access.</p>
+            <div class="news-form">
+                <input type="email" placeholder="your@vexa.com">
+                <button>Subscribe →</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>VEXA</h4>
+                <p>Est. 2023 · A design-driven ecosystem. Objects, garments, and rare artifacts.</p>
+                <div style="margin-top: 16px; display: flex; gap: 14px;">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-x-twitter"></i>
+                    <i class="fab fa-figma"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                
+        </div>
+        <div class="copyright">
+            © 2026 VEXA — Each piece, a signature. All images represent unique visual identities.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Add to cart interactive demo — all product images are distinct
+    document.querySelectorAll('.add-to-cart').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const card = btn.closest('.product-card');
+            const productName = card?.querySelector('.product-name')?.innerText || 'Unique piece';
+            alert(`✓ ${productName} added to your Vexa basket. (demo experience)`);
+        });
+    });
+
+    document.querySelector('.btn-primary')?.addEventListener('click', () => {
+        alert('Explore the full Vexa collection — new dimensions await.');
+    });
+
+    const subBtn = document.querySelector('.news-form button');
+    if(subBtn) {
+        subBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('You’re now on the Vexa waiting list — stay tuned.');
+        });
+    }
+</script>
+</body>
+</html>

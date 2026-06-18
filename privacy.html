@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Vexa | Privacy Policy — Data Protection & Transparency</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FEFCF8;
+            color: #1A2C3C;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* ===== HEADER (consistent Vexa branding) ===== */
+        .site-header {
+            background: #ffffff;
+            box-shadow: 0 2px 18px rgba(0,0,0,0.02), 0 1px 0 #eceef0;
+            position: sticky;
+            top: 0;
+            z-index: 200;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 18px 0;
+            gap: 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #1E2F4A, #C2492D);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .logo-accent {
+            font-size: 30px;
+            font-weight: 700;
+            color: #E05A2E;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #2c3e50;
+            transition: 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: #E05A2E;
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 22px;
+            font-size: 1.2rem;
+        }
+
+        .header-icons i {
+            cursor: pointer;
+            transition: 0.2s;
+            color: #2c3e50;
+        }
+
+        .header-icons i:hover {
+            color: #E05A2E;
+        }
+
+        /* ===== PRIVACY PAGE SPECIFIC STYLES ===== */
+        .privacy-hero {
+            background: linear-gradient(105deg, #FFF6ED 0%, #FFFCF5 100%);
+            padding: 64px 0 48px;
+            border-bottom: 1px solid #F0E2D4;
+        }
+
+        .privacy-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .privacy-header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #1E2F4A, #C2492D);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 16px;
+        }
+
+        .last-updated {
+            color: #7E8C9E;
+            font-size: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #FFF;
+            padding: 6px 18px;
+            border-radius: 40px;
+            margin-top: 12px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+
+        .privacy-content {
+            padding: 60px 0 90px;
+        }
+
+        .privacy-card {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 12px 32px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);
+            padding: 48px 56px;
+            border: 1px solid #F1E5DA;
+        }
+
+        .privacy-section {
+            margin-bottom: 40px;
+            scroll-margin-top: 100px;
+        }
+
+        .privacy-section h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1E2F4A;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 4px solid #E05A2E;
+            padding-left: 20px;
+        }
+
+        .privacy-section h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 24px 0 12px 0;
+            color: #2C3E66;
+        }
+
+        .privacy-section p {
+            margin-bottom: 16px;
+            color: #2E4059;
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        .privacy-section ul, .privacy-section ol {
+            margin: 16px 0 20px 32px;
+            color: #2E4059;
+        }
+
+        .privacy-section li {
+            margin-bottom: 10px;
+        }
+
+        .legal-highlight {
+            background: #FEF5ED;
+            padding: 18px 24px;
+            border-radius: 20px;
+            border-left: 3px solid #E05A2E;
+            margin: 24px 0;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.9rem;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #E8DDD2;
+            padding: 12px 16px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .data-table th {
+            background: #FCF6F0;
+            font-weight: 600;
+            color: #1E2F4A;
+        }
+
+        .back-to-top {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #F4EFE9;
+            padding: 10px 22px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #1E2F4A;
+            transition: 0.2s;
+            margin-top: 32px;
+        }
+
+        .back-to-top:hover {
+            background: #E05A2E;
+            color: white;
+        }
+
+        hr {
+            margin: 32px 0;
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #E0CBB8, transparent);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #0F1722;
+            color: #a6b3c4;
+            padding: 52px 0 32px;
+            margin-top: 20px;
+        }
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 18px;
+        }
+        .footer-col a, .footer-col p {
+            color: #9aaebf;
+            text-decoration: none;
+            line-height: 1.8;
+            display: block;
+            font-size: 0.85rem;
+        }
+        .footer-col a:hover {
+            color: #E05A2E;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #252e3c;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 780px) {
+            .privacy-card {
+                padding: 32px 24px;
+            }
+            .privacy-header h1 {
+                font-size: 2.2rem;
+            }
+            .navbar {
+                flex-direction: column;
+            }
+            .data-table th, .data-table td {
+                padding: 8px 10px;
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header identical to Vexa brand -->
+<header class="site-header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo-area">
+                <span class="logo">VEXA</span>
+                <span class="logo-accent">⏤</span>
+            </div>
+            <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="about.html">About Us</a>
+            </div>
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-user"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Privacy Hero Section -->
+    <section class="privacy-hero">
+        <div class="container privacy-header">
+            <h1>Privacy Policy</h1>
+            <p style="max-width: 600px; margin: 12px auto 0; color: #5A6E82;">Your data is yours. We believe in radical transparency — how we collect, use, and protect your information.</p>
+            <div class="last-updated">
+                <i class="far fa-calendar-alt"></i> Last updated: June 15, 2026
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Privacy Content -->
+    <section class="privacy-content">
+        <div class="container">
+            <div class="privacy-card">
+                
+                <div class="privacy-section" id="intro">
+                    <h2><i class="fas fa-shield-heart"></i> 1. Our Commitment to Privacy</h2>
+                    <p>At Vexa ("we", "us", "our"), we are committed to protecting your personal information and respecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you visit our website, make a purchase, or interact with our services. By using Vexa, you consent to the practices described in this policy.</p>
+                    <div class="legal-highlight">
+                        <i class="fas fa-lock" style="margin-right: 10px; color: #E05A2E;"></i> <strong>Core principle:</strong> We never sell your personal data to third parties. Ever.
+                    </div>
+                </div>
+
+                <div class="privacy-section" id="info-collect">
+                    <h2><i class="fas fa-database"></i> 2. Information We Collect</h2>
+                    <p>We collect information that you voluntarily provide to us when you register on the Site, place an order, subscribe to our newsletter, or contact customer support. We may also automatically collect certain technical data.</p>
+                    
+                    <h3>Personal Information You Provide</h3>
+                    <ul>
+                        <li><strong>Identity Data:</strong> Name, email address, shipping/billing address, phone number.</li>
+                        <li><strong>Payment Data:</strong> Credit card details (processed securely by PCI-compliant partners; Vexa does not store full card numbers).</li>
+                        <li><strong>Account Credentials:</strong> Username, password, preferences, wishlist items.</li>
+                        <li><strong>Communications:</strong> Messages, feedback, or survey responses.</li>
+                    </ul>
+
+                    <h3>Automatically Collected Data</h3>
+                    <ul>
+                        <li><strong>Device & Usage:</strong> IP address, browser type, operating system, pages visited, time spent, referring URLs.</li>
+                        <li><strong>Cookies & Tracking:</strong> We use essential and analytical cookies to improve your experience (see Section 5).</li>
+                    </ul>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr><th>Category</th><th>Examples</th><th>Purpose</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Transaction</td><td>Purchase history, order IDs</td><td>Fulfillment & returns</td></tr>
+                            <tr><td>Preference</td><td>Language, currency, size guide selections</td><td>Personalize experience</td></tr>
+                            <tr><td>Analytics</td><td>Page clicks, referral sources</td><td>Improve Site performance</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="privacy-section" id="usage">
+                    <h2><i class="fas fa-chart-line"></i> 3. How We Use Your Information</h2>
+                    <p>Vexa uses your information for legitimate business purposes, including:</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle" style="color:#E05A2E; width: 20px;"></i> Processing and delivering your orders, returns, and exchanges.</li>
+                        <li><i class="fas fa-check-circle" style="color:#E05A2E;"></i> Communicating with you about order status, shipping updates, and customer support.</li>
+                        <li><i class="fas fa-check-circle" style="color:#E05A2E;"></i> Sending marketing communications (only with your consent, which you may withdraw at any time).</li>
+                        <li><i class="fas fa-check-circle" style="color:#E05A2E;"></i> Detecting and preventing fraud, security incidents, or unauthorized transactions.</li>
+                        <li><i class="fas fa-check-circle" style="color:#E05A2E;"></i> Improving our website, product selection, and user experience through analytics.</li>
+                        <li><i class="fas fa-check-circle" style="color:#E05A2E;"></i> Complying with legal obligations, such as tax and record-keeping requirements.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section" id="sharing">
+                    <h2><i class="fas fa-share-alt"></i> 4. Information Sharing & Disclosure</h2>
+                    <p>We do not sell or rent your personal data. However, we may share information with trusted third parties that help us operate our business, subject to strict confidentiality agreements:</p>
+                    <ul>
+                        <li><strong>Service Providers:</strong> Payment processors (Stripe, PayPal), shipping carriers (UPS, DHL), email marketing platforms (Klaviyo), and analytics providers (Google Analytics).</li>
+                        <li><strong>Legal Compliance:</strong> If required by law, court order, or government regulation, we may disclose your information to protect our rights, safety, or property.</li>
+                        <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale, your data may be transferred. We will notify you via email or prominent notice on our Site.</li>
+                    </ul>
+                    <div class="legal-highlight">
+                        <i class="fas fa-handshake"></i> <strong>Third-party links:</strong> Our Site may contain links to external sites. Vexa is not responsible for the privacy practices of those platforms.
+                    </div>
+                </div>
+
+                <div class="privacy-section" id="cookies">
+                    <h2><i class="fas fa-cookie-bite"></i> 5. Cookies & Tracking Technologies</h2>
+                    <p>We use cookies, pixels, and similar technologies to enhance your browsing experience, analyze traffic, and personalize content. You can control cookies through your browser settings. Disabling certain cookies may affect functionality.</p>
+                    <h3>Types of Cookies We Use</h3>
+                    <ul>
+                        <li><strong>Essential Cookies:</strong> Required for shopping cart, checkout, and account login.</li>
+                        <li><strong>Analytics/Performance:</strong> Help us understand how visitors interact with our Site (e.g., Google Analytics).</li>
+                        <li><strong>Functional:</strong> Remember your preferences (currency, region, saved items).</li>
+                        <li><strong>Targeting/Advertising:</strong> Used to deliver relevant Vexa ads on other platforms (you can opt-out via your ad settings).</li>
+                    </ul>
+                    <p>For more details, see our <a href="#" style="color:#E05A2E;">Cookie Preference Center</a> available in the footer.</p>
+                </div>
+
+                <div class="privacy-section" id="data-security">
+                    <h2><i class="fas fa-shield-virus"></i> 6. Data Security & Retention</h2>
+                    <p>We implement industry-standard administrative, technical, and physical safeguards to protect your personal information. This includes SSL encryption, secure data centers, restricted access, and regular security audits. However, no method of transmission over the Internet is 100% secure, and we cannot guarantee absolute security.</p>
+                    <p><strong>Retention:</strong> We retain your personal data only as long as necessary to fulfill the purposes outlined in this policy, unless a longer retention period is required by law (e.g., tax records for 7 years). After that, your data will be anonymized or securely deleted.</p>
+                </div>
+
+                <div class="privacy-section" id="your-rights">
+                    <h2><i class="fas fa-user-check"></i> 7. Your Privacy Rights (GDPR, CCPA, & Global)</h2>
+                    <p>Depending on your location, you may have certain rights regarding your personal data. Vexa respects and facilitates these rights:</p>
+                    <ul>
+                        <li><strong>Right to Access:</strong> Request a copy of the personal data we hold about you.</li>
+                        <li><strong>Right to Rectification:</strong> Correct inaccurate or incomplete information.</li>
+                        <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> Request deletion of your data, subject to legal obligations.</li>
+                        <li><strong>Right to Restrict Processing:</strong> Limit how we use your data in certain circumstances.</li>
+                        <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format.</li>
+                        <li><strong>Right to Object:</strong> Opt-out of direct marketing or processing based on legitimate interests.</li>
+                        <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising any of these rights.</li>
+                    </ul>
+                    <p>To exercise these rights, contact us at <strong>privacy@vexa.com</strong>. We will respond within 30 days. For EU residents, you also have the right to lodge a complaint with your local supervisory authority.</p>
+                </div>
+
+                <div class="privacy-section" id="children">
+                    <h2><i class="fas fa-child"></i> 8. Children's Privacy</h2>
+                    <p>Vexa does not knowingly collect personal information from children under the age of 13. If we discover that a child under 13 has provided us with personal data, we will delete it immediately. Parents or guardians who believe their child has submitted information should contact us.</p>
+                </div>
+
+                <div class="privacy-section" id="international">
+                    <h2><i class="fas fa-globe"></i> 9. International Data Transfers</h2>
+                    <p>Vexa operates from the United States and processes data on servers located in the US and EU. If you are accessing our Site from outside the US, please be aware that your information may be transferred to, stored, and processed in a country where data protection laws may differ. We ensure appropriate safeguards (e.g., Standard Contractual Clauses) are in place for such transfers.</p>
+                </div>
+
+                <div class="privacy-section" id="policy-updates">
+                    <h2><i class="fas fa-sync-alt"></i> 10. Changes to This Privacy Policy</h2>
+                    <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. The "Last updated" date at the top of this page indicates when the latest version was posted. Significant changes will be notified via email or a prominent notice on our Site. Your continued use of Vexa after changes constitutes acceptance of the revised policy.</p>
+                </div>
+
+                <div class="privacy-section" id="contact-privacy">
+                    <h2><i class="fas fa-envelope-open-text"></i> 11. Contact Us</h2>
+                    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data handling practices, please reach out to our Data Protection Officer (DPO):</p>
+                    <p>
+                        <i class="fas fa-building"></i> Vexa Privacy Office – Brooklyn Navy Yard, 63 Flushing Ave, Brooklyn, NY 11205<br>
+                        <i class="fas fa-envelope"></i> privacy@vexa.com<br>
+                        <i class="fas fa-phone-alt"></i> +1 (212) 547-9800 (ext. 401)
+                    </p>
+                    <p>For data subject requests, please use <strong>privacy@vexa.com</strong> with the subject line "Privacy Request".</p>
+                </div>
+
+                <hr>
+
+                <div style="text-align: center; margin-top: 24px;">
+                    <a href="#" class="back-to-top" id="backToTopBtn">
+                        <i class="fas fa-arrow-up"></i> Back to top
+                    </a>
+                </div>
+
+                <p style="font-size: 0.8rem; text-align: center; margin-top: 40px; color: #8A99AA;">
+                    <i class="far fa-shield"></i> Vexa is committed to ongoing privacy compliance. This policy is reviewed annually.
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>VEXA</h4>
+                <p>Est. 2023 · A design-driven ecosystem. Objects, garments, and rare artifacts.</p>
+                <div style="margin-top: 16px; display: flex; gap: 14px;">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-x-twitter"></i>
+                    <i class="fab fa-figma"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                
+        </div>
+        <div class="copyright">
+            © 2026 VEXA — Your privacy is our priority. Read our full Privacy Policy.
+        </div>
+    </div>
+</footer>
+
+<!-- Simple JS for back-to-top -->
+<script>
+    const backBtn = document.getElementById('backToTopBtn');
+    if(backBtn) {
+        backBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    }
+    console.log('Vexa Privacy Policy — transparent data governance');
+</script>
+</body>
+</html>

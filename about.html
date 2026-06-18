@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Vexa | About Us — The Story Behind the Object</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FEFCF8;
+            color: #1A2C3C;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* ===== HEADER (consistent Vexa branding) ===== */
+        .site-header {
+            background: #ffffff;
+            box-shadow: 0 2px 18px rgba(0,0,0,0.02), 0 1px 0 #eceef0;
+            position: sticky;
+            top: 0;
+            z-index: 200;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 18px 0;
+            gap: 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #1E2F4A, #C2492D);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .logo-accent {
+            font-size: 30px;
+            font-weight: 700;
+            color: #E05A2E;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #2c3e50;
+            transition: 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: #E05A2E;
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 22px;
+            font-size: 1.2rem;
+        }
+
+        .header-icons i {
+            cursor: pointer;
+            transition: 0.2s;
+            color: #2c3e50;
+        }
+
+        .header-icons i:hover {
+            color: #E05A2E;
+        }
+
+        /* ===== ABOUT PAGE SPECIFIC STYLES ===== */
+        .about-hero {
+            background: linear-gradient(115deg, #FDF7F0 0%, #FFFCF5 100%);
+            padding: 72px 0 56px;
+            border-bottom: 1px solid #F0E2D4;
+        }
+
+        .about-header {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .about-header h1 {
+            font-size: 3.3rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #1E2F4A, #C2492D);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 20px;
+        }
+
+        .about-header .tagline {
+            font-size: 1.2rem;
+            color: #5A6E82;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* story sections */
+        .story-section {
+            padding: 70px 0 60px;
+        }
+
+        .story-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 56px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .story-text {
+            flex: 1.2;
+            min-width: 280px;
+        }
+
+        .story-text h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1E2F4A;
+            letter-spacing: -0.3px;
+        }
+
+        .story-text .lead {
+            font-size: 1.1rem;
+            color: #4A5B72;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .story-text p {
+            margin-bottom: 18px;
+            color: #3D5068;
+            line-height: 1.6;
+        }
+
+        .story-image {
+            flex: 1;
+            min-width: 280px;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 20px 34px -12px rgba(0,0,0,0.12);
+        }
+
+        .story-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .story-image img:hover {
+            transform: scale(1.02);
+        }
+
+        .values-section {
+            background: #FFF9F2;
+            padding: 70px 0;
+            text-align: center;
+        }
+
+        .values-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            flex: 1;
+            min-width: 220px;
+            background: white;
+            padding: 32px 24px;
+            border-radius: 32px;
+            transition: all 0.25s;
+            border: 1px solid #F2E4D8;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .value-card:hover {
+            transform: translateY(-6px);
+            border-color: #E05A2E30;
+            box-shadow: 0 20px 28px -12px rgba(0,0,0,0.08);
+        }
+
+        .value-card i {
+            font-size: 2.5rem;
+            color: #E05A2E;
+            margin-bottom: 20px;
+        }
+
+        .value-card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .value-card p {
+            color: #5E6F86;
+            font-size: 0.9rem;
+        }
+
+        .team-section {
+            padding: 70px 0 80px;
+            background: white;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #1E2F4A;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #6E7F96;
+            margin-bottom: 56px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .team-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 48px;
+        }
+
+        .team-member {
+            text-align: center;
+            max-width: 240px;
+        }
+
+        .member-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 100%;
+            object-fit: cover;
+            margin-bottom: 18px;
+            border: 4px solid #F5E6DB;
+            transition: 0.2s;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+        }
+
+        .team-member h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .team-member p {
+            color: #E05A2E;
+            font-weight: 500;
+            font-size: 0.85rem;
+            margin-top: 6px;
+        }
+
+        .milestone {
+            background: linear-gradient(135deg, #1E2F4A 0%, #2A3F5E 100%);
+            color: white;
+            padding: 64px 0;
+            text-align: center;
+        }
+
+        .milestone-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 30px;
+        }
+
+        .milestone-item h3 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: #FFCFB0;
+        }
+
+        .milestone-item p {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        .back-to-top {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #F4EFE9;
+            padding: 10px 22px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #1E2F4A;
+            transition: 0.2s;
+            margin-top: 40px;
+        }
+
+        .back-to-top:hover {
+            background: #E05A2E;
+            color: white;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #0F1722;
+            color: #a6b3c4;
+            padding: 52px 0 32px;
+        }
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 18px;
+        }
+        .footer-col a, .footer-col p {
+            color: #9aaebf;
+            text-decoration: none;
+            line-height: 1.8;
+            display: block;
+            font-size: 0.85rem;
+        }
+        .footer-col a:hover {
+            color: #E05A2E;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #252e3c;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 780px) {
+            .about-header h1 {
+                font-size: 2.4rem;
+            }
+            .navbar {
+                flex-direction: column;
+            }
+            .story-grid {
+                flex-direction: column;
+            }
+            .values-grid {
+                gap: 24px;
+            }
+            .member-img {
+                width: 140px;
+                height: 140px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header identical to Vexa brand -->
+<header class="site-header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo-area">
+                <span class="logo">VEXA</span>
+                <span class="logo-accent">⏤</span>
+            </div>
+            <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="about.html">About Us</a>
+            </div>
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-user"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- About Hero Section -->
+    <section class="about-hero">
+        <div class="container about-header">
+            <h1>About Vexa</h1>
+            <p class="tagline">We design for the curious, the collectors, and those who see beauty in the unconventional. Objects that live with intention.</p>
+        </div>
+    </section>
+
+    <!-- Story: Origin -->
+    <section class="story-section">
+        <div class="container story-grid">
+            <div class="story-text">
+                <h2>Origin // The idea</h2>
+                <p class="lead">Founded in 2023, Vexa emerged from a simple belief: the things we surround ourselves with should inspire, endure, and respect the planet.</p>
+                <p>What started as a small Brooklyn atelier — crafting limited-run furniture and wearables — quickly grew into a global collective of designers, engineers, and artisans. We were tired of disposable design. We wanted to create pieces that carry a soul, that age beautifully, and that tell a story beyond the transaction.</p>
+                <p>Today, Vexa stands for radical craftsmanship, material honesty, and a future where every object is made to be kept.</p>
+            </div>
+            <div class="story-image">
+                <img src="https://picsum.photos/id/106/620/500" alt="Vexa studio atelier">
+            </div>
+        </div>
+    </section>
+
+    <!-- Story: Philosophy (reverse layout) -->
+    <section class="story-section" style="padding-top: 0;">
+        <div class="container story-grid" style="flex-direction: row-reverse;">
+            <div class="story-text">
+                <h2>Philosophy // Slow & deliberate</h2>
+                <p>We reject the seasonal churn of fast production. Each Vexa piece undergoes months of prototyping, material research, and ethical sourcing. Our collections are small, thoughtful, and released only when ready.</p>
+                <p>We work with recycled metals, regenerative fibers, and local craftspeople whenever possible. Our packaging is 100% plastic-free and compostable. Transparency is our default — from the origin of our leather to the carbon footprint of each shipment.</p>
+                <p>Owning a Vexa object means joining a community that values longevity over trends.</p>
+            </div>
+            <div class="story-image">
+                <img src="https://picsum.photos/id/30/620/500" alt="Vexa material craft">
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <h2 style="font-size: 2rem; font-weight: 700;">Our core values</h2>
+            <p style="color: #5E6F86; max-width: 600px; margin: 12px auto 0;">The principles that guide every decision, from sketch to shipment.</p>
+            <div class="values-grid">
+                <div class="value-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Radical sustainability</h3>
+                    <p>Net-zero carbon by 2028. Circular design, repair-first mindset, and zero-waste packaging.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-hand-sparkles"></i>
+                    <h3>Masterful craft</h3>
+                    <p>Every seam, joint, and finish is refined by hand. We partner with artisan workshops globally.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>Radical transparency</h3>
+                    <p>Full material disclosures, pricing breakdowns, and honest supply chain mapping.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-infinity"></i>
+                    <h3>Timeless over trendy</h3>
+                    <p>We design for decades, not for seasons. Objects that evolve with you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section (unique images per member) -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">The collective</h2>
+            <p class="section-subtitle">A multidisciplinary team spread across Brooklyn, Tokyo, and Milan — united by obsession with form and function.</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img class="member-img" src="https://picsum.photos/id/64/240/240" alt="Elena Voss">
+                    <h4>Elena Voss</h4>
+                    <p>Founder & Creative Director</p>
+                </div>
+                <div class="team-member">
+                    <img class="member-img" src="https://picsum.photos/id/91/240/240" alt="Kenji Tanaka">
+                    <h4>Kenji Tanaka</h4>
+                    <p>Head of Product & Materials</p>
+                </div>
+                <div class="team-member">
+                    <img class="member-img" src="https://picsum.photos/id/69/240/240" alt="Samira Okafor">
+                    <h4>Samira Okafor</h4>
+                    <p>Lead Designer, Objects</p>
+                </div>
+                <div class="team-member">
+                    <img class="member-img" src="https://picsum.photos/id/89/240/240" alt="Luca Bianchi">
+                    <h4>Luca Bianchi</h4>
+                    <p>Studio Director & Craft Liaison</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Milestone / Impact stats -->
+    <section class="milestone">
+        <div class="container">
+            <h2 style="font-size: 1.8rem; font-weight: 600;">Vexa by the numbers</h2>
+            <div class="milestone-grid">
+                <div class="milestone-item">
+                    <h3>14</h3>
+                    <p>craft partners worldwide</p>
+                </div>
+                <div class="milestone-item">
+                    <h3>2,500+</h3>
+                    <p>trees planted (reforestation)</p>
+                </div>
+                <div class="milestone-item">
+                    <h3>100%</h3>
+                    <p>plastic-free packaging since 2024</p>
+                </div>
+                <div class="milestone-item">
+                    <h3>45+</h3>
+                    <p>unique material innovations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global presence & sustainability commitment -->
+    <section class="story-section" style="padding: 70px 0 60px;">
+        <div class="container story-grid">
+            <div class="story-text">
+                <h2>Join the slow movement</h2>
+                <p class="lead">Vexa isn't just a store — it's a growing community of intentional owners, makers, and advocates for better design.</p>
+                <p>We host repair workshops, material libraries, and design talks. Every purchase supports our long-term mission to decarbonize the object economy. We believe that the most sustainable object is the one you never want to replace.</p>
+                <p style="margin-top: 24px;"><strong>→ Visit our studio in Brooklyn or explore our journal for deep dives into craft.</strong></p>
+                <a href="#" style="display: inline-block; margin-top: 20px; background: #E05A2E; color: white; padding: 12px 28px; border-radius: 40px; text-decoration: none; font-weight: 500;">Explore our collections</a>
+            </div>
+            <div class="story-image">
+                <img src="https://picsum.photos/id/162/620/500" alt="Vexa community workshop">
+            </div>
+        </div>
+    </section>
+
+    <div style="text-align: center; margin-bottom: 40px;">
+        <a href="#" class="back-to-top" id="backToTopBtn">
+            <i class="fas fa-arrow-up"></i> Back to top
+        </a>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>VEXA</h4>
+                <p>Est. 2023 · A design-driven ecosystem. Objects, garments, and rare artifacts.</p>
+                <div style="margin-top: 16px; display: flex; gap: 14px;">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-x-twitter"></i>
+                    <i class="fab fa-figma"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                
+        </div>
+        <div class="copyright">
+            © 2026 VEXA — Designed to last, built with care.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Back to top button functionality
+    const backBtn = document.getElementById('backToTopBtn');
+    if(backBtn) {
+        backBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+    console.log('Vexa About Us — story of mindful creation');
+</script>
+</body>
+</html>

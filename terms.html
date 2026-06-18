@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Vexa | Terms of Service — Legal Framework</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FEFCF8;
+            color: #1A2C3C;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* ===== HEADER (consistent with Vexa brand) ===== */
+        .site-header {
+            background: #ffffff;
+            box-shadow: 0 2px 18px rgba(0,0,0,0.02), 0 1px 0 #eceef0;
+            position: sticky;
+            top: 0;
+            z-index: 200;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 18px 0;
+            gap: 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #1E2F4A, #C2492D);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .logo-accent {
+            font-size: 30px;
+            font-weight: 700;
+            color: #E05A2E;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #2c3e50;
+            transition: 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: #E05A2E;
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 22px;
+            font-size: 1.2rem;
+        }
+
+        .header-icons i {
+            cursor: pointer;
+            transition: 0.2s;
+            color: #2c3e50;
+        }
+
+        .header-icons i:hover {
+            color: #E05A2E;
+        }
+
+        /* ===== TERMS PAGE SPECIFIC STYLES ===== */
+        .terms-hero {
+            background: linear-gradient(105deg, #FFF6ED 0%, #FFFCF5 100%);
+            padding: 64px 0 48px;
+            border-bottom: 1px solid #F0E2D4;
+        }
+
+        .terms-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .terms-header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #1E2F4A, #C2492D);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 16px;
+        }
+
+        .last-updated {
+            color: #7E8C9E;
+            font-size: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #FFF;
+            padding: 6px 18px;
+            border-radius: 40px;
+            margin-top: 12px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+
+        .terms-content {
+            padding: 60px 0 90px;
+        }
+
+        .terms-card {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 12px 32px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);
+            padding: 48px 56px;
+            border: 1px solid #F1E5DA;
+        }
+
+        .terms-section {
+            margin-bottom: 40px;
+            scroll-margin-top: 100px;
+        }
+
+        .terms-section h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1E2F4A;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 4px solid #E05A2E;
+            padding-left: 20px;
+        }
+
+        .terms-section h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 24px 0 12px 0;
+            color: #2C3E66;
+        }
+
+        .terms-section p {
+            margin-bottom: 16px;
+            color: #2E4059;
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        .terms-section ul, .terms-section ol {
+            margin: 16px 0 20px 32px;
+            color: #2E4059;
+        }
+
+        .terms-section li {
+            margin-bottom: 10px;
+        }
+
+        .legal-highlight {
+            background: #FEF5ED;
+            padding: 18px 24px;
+            border-radius: 20px;
+            border-left: 3px solid #E05A2E;
+            margin: 24px 0;
+        }
+
+        .back-to-top {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #F4EFE9;
+            padding: 10px 22px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #1E2F4A;
+            transition: 0.2s;
+            margin-top: 32px;
+        }
+
+        .back-to-top:hover {
+            background: #E05A2E;
+            color: white;
+        }
+
+        hr {
+            margin: 32px 0;
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #E0CBB8, transparent);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #0F1722;
+            color: #a6b3c4;
+            padding: 52px 0 32px;
+            margin-top: 20px;
+        }
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 18px;
+        }
+        .footer-col a, .footer-col p {
+            color: #9aaebf;
+            text-decoration: none;
+            line-height: 1.8;
+            display: block;
+            font-size: 0.85rem;
+        }
+        .footer-col a:hover {
+            color: #E05A2E;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #252e3c;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 780px) {
+            .terms-card {
+                padding: 32px 24px;
+            }
+            .terms-header h1 {
+                font-size: 2.2rem;
+            }
+            .navbar {
+                flex-direction: column;
+            }
+            .terms-section h2 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header identical to Vexa brand (consistent navigation) -->
+<header class="site-header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo-area">
+                <span class="logo">VEXA</span>
+                <span class="logo-accent">⏤</span>
+            </div>
+            <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="about.html">About Us</a>
+            </div>
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-user"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Terms Hero Section -->
+    <section class="terms-hero">
+        <div class="container terms-header">
+            <h1>Terms of Service</h1>
+            <p style="max-width: 600px; margin: 12px auto 0; color: #5A6E82;">The legal framework that defines our relationship — transparency, integrity, and your rights as part of the Vexa universe.</p>
+            <div class="last-updated">
+                <i class="far fa-calendar-alt"></i> Last updated: June 15, 2026
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Terms Content -->
+    <section class="terms-content">
+        <div class="container">
+            <div class="terms-card">
+                <!-- Quick navigation / back to top later -->
+                <div class="terms-section" id="agreement">
+                    <h2><i class="fas fa-file-signature" style="font-size: 1.4rem;"></i> 1. Agreement to Terms</h2>
+                    <p>Welcome to Vexa ("Company", "we", "us", "our"). By accessing or using the Vexa website (the "Site") and any related services, you agree to be bound by these Terms of Service ("Terms"). If you disagree with any part of these Terms, you may not access the Site or purchase any products. These Terms apply to all visitors, users, and customers of the Vexa ecosystem.</p>
+                    <div class="legal-highlight">
+                        <i class="fas fa-gavel" style="margin-right: 10px; color: #E05A2E;"></i> <strong>Legal capacity:</strong> By using Vexa, you confirm that you are at least 18 years old or accessing under parental supervision.
+                    </div>
+                </div>
+
+                <div class="terms-section" id="purchases">
+                    <h2><i class="fas fa-shopping-bag"></i> 2. Products & Orders</h2>
+                    <p>All products displayed on Vexa are limited-edition, designed with unique materials and craftsmanship. We reserve the right to discontinue any item or modify product descriptions at any time.</p>
+                    <h3>Order Acceptance</h3>
+                    <p>After placing an order, you will receive an email confirmation. We reserve the right to refuse or cancel any order for reasons including but not limited to: product availability, errors in pricing, or suspected fraud. In the event of a cancellation, we will notify you and issue a full refund.</p>
+                    <h3>Pricing & Taxes</h3>
+                    <p>All prices are listed in USD and do not include applicable taxes or shipping fees, which will be added at checkout. Vexa is not responsible for duties or customs fees for international shipments.</p>
+                </div>
+
+                <div class="terms-section" id="shipping-returns">
+                    <h2><i class="fas fa-truck-fast"></i> 3. Shipping & Returns</h2>
+                    <p>We partner with global carriers to ensure safe delivery. Estimated shipping times are displayed at checkout, but delays may occur due to circumstances beyond our control. Vexa offers a <strong>30-day return window</strong> for unused items in original packaging. Return shipping costs are the buyer's responsibility unless the product arrives damaged or defective. Please contact our support team at <strong>returns@vexa.com</strong> to initiate a return.</p>
+                    <ul>
+                        <li>Items marked "Final Sale" cannot be returned or exchanged.</li>
+                        <li>Refunds are processed within 10 business days after inspection.</li>
+                        <li>Custom-made or personalized pieces are non-refundable.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section" id="account">
+                    <h2><i class="fas fa-user-lock"></i> 4. User Accounts & Responsibilities</h2>
+                    <p>To access certain features (order history, wishlist, early releases), you may need to register for an account. You are responsible for maintaining the confidentiality of your password and for all activities under your account. Notify us immediately at <strong>security@vexa.com</strong> of any unauthorized use. Vexa reserves the right to suspend or terminate accounts that violate these Terms.</p>
+                </div>
+
+                <div class="terms-section" id="intellectual-property">
+                    <h2><i class="fas fa-copyright"></i> 5. Intellectual Property</h2>
+                    <p>All content on the Vexa Site — including but not limited to text, graphics, logos, product designs, images, audio clips, and software — is the exclusive property of Vexa or its licensors and is protected by international copyright, trademark, and design laws. You may not reproduce, distribute, or create derivative works without explicit written permission. The Vexa name, logo, and product silhouettes are registered trademarks.</p>
+                </div>
+
+                <div class="terms-section" id="prohibited-use">
+                    <h2><i class="fas fa-ban"></i> 6. Prohibited Activities</h2>
+                    <p>You agree not to engage in any of the following prohibited activities:</p>
+                    <ul>
+                        <li>Using the Site for any unlawful purpose or to solicit illegal acts.</li>
+                        <li>Attempting to reverse engineer, scrape, or exploit the Site's code or data.</li>
+                        <li>Interfering with security features or transmitting malware.</li>
+                        <li>Impersonating another person or providing false information.</li>
+                        <li>Reselling Vexa products without prior authorization.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section" id="warranty">
+                    <h2><i class="fas fa-shield-alt"></i> 7. Warranty & Disclaimer</h2>
+                    <p>Vexa guarantees that all products are free from material defects upon delivery. Our 2-year limited warranty covers manufacturing faults but does not cover normal wear and tear, misuse, or unauthorized modifications. <strong>THE SITE AND PRODUCTS ARE PROVIDED "AS IS" WITHOUT WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE, TO THE FULLEST EXTENT PERMITTED BY LAW.</strong></p>
+                    <div class="legal-highlight">
+                        <i class="fas fa-exclamation-triangle"></i> Some jurisdictions do not allow limitations on implied warranties, so the above may not apply to you. In such cases, liability is limited to the maximum extent allowed.
+                    </div>
+                </div>
+
+                <div class="terms-section" id="liability">
+                    <h2><i class="fas fa-scale-balanced"></i> 8. Limitation of Liability</h2>
+                    <p>To the maximum extent permitted by applicable law, Vexa shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including lost profits or data, arising from your use of the Site or products, even if advised of the possibility of such damages. Our total liability shall not exceed the amount paid by you for the specific product giving rise to the claim.</p>
+                </div>
+
+                <div class="terms-section" id="indemnification">
+                    <h2><i class="fas fa-handshake"></i> 9. Indemnification</h2>
+                    <p>You agree to indemnify and hold harmless Vexa, its affiliates, and employees from any claims, damages, losses, or expenses (including legal fees) arising out of your violation of these Terms, your misuse of the Site, or your infringement of any third-party rights.</p>
+                </div>
+
+                <div class="terms-section" id="governing-law">
+                    <h2><i class="fas fa-gavel"></i> 10. Governing Law & Disputes</h2>
+                    <p>These Terms shall be governed by and construed in accordance with the laws of the State of New York, without regard to conflict-of-law principles. Any legal action or proceeding relating to your access to the Site shall be instituted exclusively in state or federal courts located in New York County, New York. You agree to submit to the jurisdiction of such courts and waive any objection based on venue.</p>
+                    <p>For disputes under $5,000, either party may elect to resolve the matter through binding arbitration conducted by a single arbitrator in accordance with the rules of the American Arbitration Association.</p>
+                </div>
+
+                <div class="terms-section" id="changes">
+                    <h2><i class="fas fa-clock"></i> 11. Modifications to Terms</h2>
+                    <p>We reserve the right to update these Terms at any time. Changes will be effective immediately upon posting on this page. Your continued use of the Site after any changes constitutes acceptance of the revised Terms. Significant updates will be communicated via email or a banner on the homepage.</p>
+                </div>
+
+                <div class="terms-section" id="contact">
+                    <h2><i class="fas fa-envelope"></i> 12. Contact Information</h2>
+                    <p>If you have any questions about these Terms, please reach out to our legal team:</p>
+                    <p><i class="fas fa-building"></i> Vexa Legal Department – Brooklyn Navy Yard, 63 Flushing Ave, Brooklyn, NY 11205<br>
+                    <i class="fas fa-envelope"></i> legal@vexa.com<br>
+                    <i class="fas fa-phone-alt"></i> +1 (212) 547-9800 (Mon-Fri, 10am–5pm EST)</p>
+                </div>
+
+                <hr>
+
+                <div style="text-align: center; margin-top: 24px;">
+                    <a href="#" class="back-to-top" id="backToTopBtn">
+                        <i class="fas fa-arrow-up"></i> Back to top
+                    </a>
+                </div>
+
+                <p style="font-size: 0.8rem; text-align: center; margin-top: 40px; color: #8A99AA;">
+                    <i class="far fa-smile"></i> Vexa is committed to fairness and transparency. These Terms form the entire agreement between you and Vexa.
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>VEXA</h4>
+                <p>Est. 2023 · A design-driven ecosystem. Objects, garments, and rare artifacts.</p>
+                <div style="margin-top: 16px; display: flex; gap: 14px;">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-x-twitter"></i>
+                    <i class="fab fa-figma"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                
+        </div>
+        <div class="copyright">
+            © 2026 VEXA — All rights reserved. By using this site, you agree to our Terms of Service.
+        </div>
+    </div>
+</footer>
+
+<!-- Simple JS for back-to-top and interactive behavior -->
+<script>
+    // Back to top button functionality
+    const backBtn = document.getElementById('backToTopBtn');
+    if(backBtn) {
+        backBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    }
+
+    // Optional: highlight anchor scroll effect for better UX (smooth already with CSS scroll-behavior)
+    document.querySelectorAll('.terms-section h2').forEach((header, index) => {
+        // add small click to copy anchor idea (no extra requirement)
+    });
+
+    // Console info: Terms page loaded
+    console.log('Vexa Terms of Service — transparent commerce');
+</script>
+</body>
+</html>
